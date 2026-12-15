@@ -1037,7 +1037,7 @@ function ToolbarFilter(props: ToolbarFilterProps) {
             data-slot="toolbar-filter"
             data-status={status ? "" : undefined}
             title={status ? statusTip : undefined}
-            className={cn(status ? "relative size-9! min-w-0 shrink-0 grow-0! basis-9! justify-center gap-0 overflow-visible p-0!" : triggerClass, className)}
+            className={cn(status ? "relative size-9! max-w-none! min-w-0 shrink-0 grow-0! basis-9! justify-center gap-0 overflow-visible p-0!" : triggerClass, className)}
           />
         }
       >
